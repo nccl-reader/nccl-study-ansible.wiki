@@ -1,5 +1,10 @@
 ## 環境
 ```
+enp1s0@nccl-study01:~$ uname -a
+Linux nccl-study01 4.4.0-142-generic #168-Ubuntu SMP Wed Jan 16 21:00:45 UTC 2019 x86_64 x86_64 x86_64 GNU/Linux
+```
+
+```
 enp1s0@nccl-study01:~$ cat /etc/os-release
 NAME="Ubuntu"
 VERSION="16.04.6 LTS (Xenial Xerus)"
